@@ -9,6 +9,7 @@
 ### Etapp 1
 
 ### Etapp 2
+
 * (X)HTML kehtivus (2p)
 * CSS kehtivus (2p)
 * Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (2p)
@@ -16,7 +17,9 @@
 * Veebilehitsejate tugi (vähemalt 60% lehitsejatest toetatud) (1p)
 * Aknasuuruste tugi (1p)
 * Heade praktikate järgimine (3p)
+
 ### Etapp 3
+
 * (X)HTML kehtivus (2p)
 * CSS kehtivus (2p)
 * Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (2p)
@@ -24,7 +27,9 @@
 * Veebilehitsejate tugi (vähemalt 60% lehitsejatest toetatud) (1p)
 * Aknasuuruste tugi (1p)
 * Heade praktikate järgimine (3p)
+
 ### Etapp 4
+
 * (X)HTML kehtivus (2p)
 * CSS kehtivus (2p)
 * Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (2p)
@@ -32,7 +37,9 @@
 * Veebilehitsejate tugi (vähemalt 60% lehitsejatest toetatud) (1p)
 * Aknasuuruste tugi (1p)
 * Heade praktikate järgimine (3p)
+
 ### Etapp 5
+
 * (X)HTML kehtivus (2p)
 * CSS kehtivus (2p)
 * Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (2p)
@@ -40,7 +47,9 @@
 * Veebilehitsejate tugi (vähemalt 60% lehitsejatest toetatud) (1p)
 * Aknasuuruste tugi (1p)
 * Heade praktikate järgimine (3p)
+
 ### Etapp 6
+
 * (X)HTML kehtivus (2p)
 * CSS kehtivus (2p)
 * Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (2p)
@@ -48,7 +57,9 @@
 * Veebilehitsejate tugi (vähemalt 60% lehitsejatest toetatud) (1p)
 * Aknasuuruste tugi (1p)
 * Heade praktikate järgimine (3p)
+
 ### Etapp 7
+
 * (X)HTML kehtivus (2p)
 * CSS kehtivus (2p)
 * Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (2p)
