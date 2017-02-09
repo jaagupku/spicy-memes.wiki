@@ -8,6 +8,9 @@
 
 ### Etapp 1
 
+* 1.3.6 Projektiplaan (tähtajaline, 1. etapp) (**6p**)
+* 1.1.10 Rakenduse koodirepositooriumi üles seadmine (**1p**)
+
 ### Etapp 2
 
 * (X)HTML kehtivus (**2p**)
