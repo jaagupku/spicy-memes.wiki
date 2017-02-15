@@ -1,6 +1,14 @@
 ## Tehnoloogiaid ja kodeerimiskeeled
 
+XHTML + CSS + Javascript + XSLT + PHP + MySQL
+
 ## Meeskond ja rollid
+
+Jaagup Kuhi
+
+Agu-Art Annuk
+
+Henri-Martin Jaakson 
 
 ## Tööülesannete jaotus
 
