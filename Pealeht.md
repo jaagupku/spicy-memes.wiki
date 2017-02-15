@@ -2,4 +2,6 @@
 
 # 1. Etapp
 * [Projektiplaan](https://github.com/jaagupku/meemi-majandus/wiki/Projektiplaan)
+
+
 # 2. Etapp
