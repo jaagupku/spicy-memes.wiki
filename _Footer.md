@@ -1,0 +1,1 @@
+[Definiton of Meme](http://www.urbandictionary.com/define.php?term=meme)
