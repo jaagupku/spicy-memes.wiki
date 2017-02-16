@@ -1,6 +1,7 @@
 ## Tehnoloogiaid ja kodeerimiskeeled
 
 XHTML + CSS + Javascript + XSLT + PHP + MySQL
+CodeIgniter
 
 ## Funktsionaalsused
 
