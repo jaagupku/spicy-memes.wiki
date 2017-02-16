@@ -12,6 +12,7 @@ XHTML + CSS + Javascript + XSLT + PHP + MySQL
 * Meemide lisamine (youtube link, pildi link, pildi üleslaadimine)
 * Vaadata enda ja teiste lisatud meeme nende kasutaja lehel.
 * Kustutada enda lisatud meeme.
+* Reportida ebasobilike pilte adminitele, mida adminid saavad vajadusel eemaldada.
 
 ## Meeskond ja rollid
 
