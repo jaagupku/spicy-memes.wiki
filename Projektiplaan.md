@@ -2,6 +2,16 @@
 
 XHTML + CSS + Javascript + XSLT + PHP + MySQL
 
+## Funktsionaalsused
+
+* Meemide sirvimine (Uusimad, top hinnatud, tõusvad)
+* Otsimine võtmesõnade järgi
+* Sisse logimine
+* Meemide kommenteerimine
+* Meemide/kommentaari hindamine (Üles/alla hääletamine)
+* Meemide lisamine (youtube link, pildi link, pildi üleslaadimine)
+* Vaadata enda ja teiste lisatud meeme.
+
 ## Meeskond ja rollid
 
 Jaagup Kuhi - 
