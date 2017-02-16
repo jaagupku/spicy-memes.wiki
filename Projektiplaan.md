@@ -6,11 +6,12 @@ XHTML + CSS + Javascript + XSLT + PHP + MySQL
 
 * Meemide sirvimine (Uusimad, top hinnatud, tõusvad)
 * Otsimine võtmesõnade järgi
-* Sisse logimine
+* Kasutaja registreerimine ja sisse logimine
 * Meemide kommenteerimine
 * Meemide/kommentaari hindamine (Üles/alla hääletamine)
 * Meemide lisamine (youtube link, pildi link, pildi üleslaadimine)
-* Vaadata enda ja teiste lisatud meeme.
+* Vaadata enda ja teiste lisatud meeme nende kasutaja lehel.
+* Kustutada enda lisatud meeme.
 
 ## Meeskond ja rollid
 
