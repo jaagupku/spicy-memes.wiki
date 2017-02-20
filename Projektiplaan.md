@@ -12,7 +12,6 @@ CodeIgniter
 * Meemide kommenteerimine
 * Meemide/kommentaari hindamine (Üles/alla hääletamine)
 * Meemide lisamine (youtube link, pildi link, pildi üleslaadimine)
-* Vaadata enda ja teiste lisatud meeme nende kasutaja lehel.
 * Kustutada enda lisatud meeme.
 * Reportida ebasobilike pilte adminitele, mida adminid saavad vajadusel eemaldada.
 
