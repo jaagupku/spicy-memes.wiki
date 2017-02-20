@@ -4,8 +4,6 @@ XHTML + CSS + Javascript + XSLT + PHP + MySQL
 
 CodeIgniter
 
-Bootstrap
-
 ## Funktsionaalsused
 
 * Meemide sirvimine (Uusimad, top hinnatud, tõusvad)
@@ -14,6 +12,7 @@ Bootstrap
 * Meemide kommenteerimine
 * Meemide/kommentaari hindamine (Üles/alla hääletamine)
 * Meemide lisamine (youtube link, pildi link, pildi üleslaadimine)
+* X kasutaja poolt laetud meemide/kommentaaride vaatamine
 * Kustutada enda lisatud meeme.
 * Reportida ebasobilike pilte adminitele, mida adminid saavad vajadusel eemaldada.
 
