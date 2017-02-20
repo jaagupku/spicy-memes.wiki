@@ -31,6 +31,7 @@ Henri-Martin Jaakson -
 
 * 1.3.6 Projektiplaan (tähtajaline, 1. etapp) (**6p**)
 * 1.1.10 Rakenduse koodirepositooriumi üles seadmine (**1p**)
+* 2.10 Prototüüp (**3p**)
 
 ### Etapp 2
 
