@@ -4,6 +4,8 @@ XHTML + CSS + Javascript + XSLT + PHP + MySQL
 
 CodeIgniter
 
+Bootstrap
+
 ## Funktsionaalsused
 
 * Meemide sirvimine (Uusimad, top hinnatud, tõusvad)
