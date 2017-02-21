@@ -28,7 +28,7 @@ Henri-Martin Jaakson -
 
 ## Ajakava
 
-### Punkte kokku **152.6**
+### Punkte kokku **152.6p** / 3 = 50.8667p 
 
 ### Etapp 1 - Kokku: **10p**
 
