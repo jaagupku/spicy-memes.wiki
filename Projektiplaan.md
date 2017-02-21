@@ -20,7 +20,7 @@ CodeIgniter
 
 Jaagup Kuhi - 
 
-Agu-Art Annuk - CSS ja HTML meister
+Agu-Art Annuk - CSS ja HTML master
 
 Henri-Martin Jaakson - 
 
