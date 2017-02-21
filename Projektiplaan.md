@@ -2,7 +2,9 @@
 
 XHTML + CSS + Javascript + XSLT + PHP + MySQL
 
-CodeIgniter
+[CodeIgniter](https://codeigniter.com/)
+
+[Atom text editor](https://atom.io/)
 
 ## Funktsionaalsused
 
