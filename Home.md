@@ -1,3 +1,4 @@
+![Spicy Memes logo](http://i.imgur.com/aseW37p.png)
 
 # 1. Etapp
 
