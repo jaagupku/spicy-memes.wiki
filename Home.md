@@ -3,7 +3,7 @@
 # 1. Etapp
 
 * 3.6 [[Projektiplaan]]
-* [1.10 Rakenduse koodirepositooriumi üles seadmine](https://github.com/jaagupku/spicy-memes)
+* 1.10 [Rakenduse koodirepositooriumi üles seadmine](https://github.com/jaagupku/spicy-memes)
 * 2.10 [[Prototüüp]]
 
 # 2. Etapp
