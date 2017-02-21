@@ -46,7 +46,7 @@ Henri-Martin Jaakson -
 * 1.8 Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) (**1.4p**)
 * [2.3 Autentimine](https://courses.cs.ut.ee/2017/vl/spring/Main/Autentimine) (Google) (**4.2p**)
 * 2.9 Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) (**4.2p**)
-* [3.5 Rakenduse ülesseadmine testkeskkonda](https://courses.cs.ut.ee/2017/vl/spring/Main/Testkeskkond) (***6p**)
+* [3.5 Rakenduse ülesseadmine testkeskkonda](https://courses.cs.ut.ee/2017/vl/spring/Main/Testkeskkond) (**6p**)
 * [(X)HTML kehtivus](https://courses.cs.ut.ee/2017/vl/spring/Main/Kehtivus) (**2p**)
 * [CSS kehtivus](https://courses.cs.ut.ee/2017/vl/spring/Main/Kehtivus) (**2p**)
 * Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (**2p**)
