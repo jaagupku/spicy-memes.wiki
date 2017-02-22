@@ -13,7 +13,7 @@
 # Kommentaaride lehekülg (sisse logimata, kommenteerimiseks vaja sisse logida)
 ![kommentaaride leht sisse logimata](http://i.imgur.com/FqFH3aA.png)
 
-# Lisamise pop-up (peab olema sisse logitud, vastasel korral sign in pop-up)
+# Meemide lisamise pop-up (peab olema sisse logitud, vastasel korral sign in pop-up)
 ![lisamise pop-up](http://i.imgur.com/JhyoXsL.png)
 
 # Oma kasutaja lehekülg (oma kasutaja, kasutajaandmete muutmine tegelikult eraldi kuvatud, pildil kõrvuti kaks vaadet)
