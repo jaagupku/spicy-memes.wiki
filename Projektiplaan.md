@@ -2,7 +2,7 @@
 
 XHTML + CSS + Javascript + XSLT + PHP + MySQL
 
-[CodeIgniter](https://codeigniter.com/)
+[CodeIgniter](https://codeigniter.com/) - php raamistik
 
 [Atom text editor](https://atom.io/)
 
