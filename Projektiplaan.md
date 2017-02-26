@@ -26,11 +26,19 @@ Jaagup Kuhi, Agu-Art Annuk, Henri-Martin Jaakson
 
 _Kuidas te näete et teie meeskonnas rollid jagunevad? Kes tegeleb millega meeskonnas? Kas keegi pühendub rohkem välimusele ja keegi teine loogikale? Või tehakse kõike võrdselt?_
 
+Rollide jaotamine on keerukas, sest kõik tahavad kõigest midagi õppida ja oma käe külge lüüa. Aga võimalik, et keegi tegeleb rohkem html ja css-iga, keegi andmebaasiga, keegi javascriptiga jne.
+
 _Kes on projekti juht? Või eksperimenteerite ilma juhita?_
+
+Projekti juhti pole. Kõik otsused võetakse vastu üheskoos. 
 
 _Kuidas jaotate ülesandeid?_
 
+Ülesandeid jaotame githubi haldusvahendeid kasutades. 
+
 _Palju aega keegi saab panustada projekti? Kas kellegil on alguse poole rohkem aega ja lõpu poole vähem? Kas tulete kokku laupäeviti, et arendada või teeb igaüks oma kodus?_
+
+Püüame jaotada ülesanded nii, et kõik saaksid panustada projekti võrdselt aega. Arendamine toimub niiviisi, et igaüks oma kodus, suhtlemiseks internet (vahepeal ilmselt trehvab ka koolis vms)
 
 ## Tööülesannete jaotus
 
