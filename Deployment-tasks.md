@@ -24,8 +24,8 @@
 ## Step 5 - Deployment
 
 1. Commit fixes if necessary and close `ngrok` tunnel with `Ctrl+C`.
-2. Now everything should be finished to deploy next phase.
-3. Add git tag by `git add tag -a etapp-X -m "Etapp X done"` and then `git push --tags`
+2. Now everything should be finished to deploy the phase.
+3. Add git tag by `git tag -a etapp-X -m "Etapp X done"` and then `git push --tags`
 4. Deploy git repository by FTP.
 5. Check if everything worked by going to [http://spicymemes.cs.ut.ee/](http://spicymemes.cs.ut.ee/).
 6. ???
