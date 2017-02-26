@@ -22,11 +22,15 @@ XHTML + CSS + Javascript + XSLT + PHP + MySQL
 
 ## Meeskond ja rollid
 
-Jaagup Kuhi - 
+Jaagup Kuhi, Agu-Art Annuk, Henri-Martin Jaakson
 
-Agu-Art Annuk - CSS ja HTML master
+_Kuidas te näete et teie meeskonnas rollid jagunevad? Kes tegeleb millega meeskonnas? Kas keegi pühendub rohkem välimusele ja keegi teine loogikale? Või tehakse kõike võrdselt?_
 
-Henri-Martin Jaakson - 
+_Kes on projekti juht? Või eksperimenteerite ilma juhita?_
+
+_Kuidas jaotate ülesandeid?_
+
+_Palju aega keegi saab panustada projekti? Kas kellegil on alguse poole rohkem aega ja lõpu poole vähem? Kas tulete kokku laupäeviti, et arendada või teeb igaüks oma kodus?_
 
 ## Tööülesannete jaotus
 
