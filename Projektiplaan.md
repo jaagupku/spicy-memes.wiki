@@ -38,7 +38,7 @@ _Kuidas jaotate ülesandeid?_
 
 _Palju aega keegi saab panustada projekti? Kas kellegil on alguse poole rohkem aega ja lõpu poole vähem? Kas tulete kokku laupäeviti, et arendada või teeb igaüks oma kodus?_
 
-Püüame jaotada ülesanded nii, et kõik saaksid panustada projekti võrdselt aega. Arendamine toimub niiviisi, et igaüks oma kodus, suhtlemiseks internet (vahepeal ilmselt trehvab ka koolis vms)
+Püüame jaotada ülesanded nii, et kõik saaksid panustada projekti võrdselt aega. Arendamine toimub niiviisi, et igaüks oma kodus, suhtlemiseks internet, discord channel (vahepeal ilmselt trehvab ka koolis vms)
 
 ## Tööülesannete jaotus
 
