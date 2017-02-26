@@ -6,6 +6,8 @@ XHTML + CSS + Javascript + XSLT + PHP + MySQL
 
 [Atom text editor](https://atom.io/)
 
+[Cloudinary](http://cloudinary.com/) - for meme storage and transformations.
+
 ## Funktsionaalsused
 
 * Meemide sirvimine (Uusimad, top hinnatud, tõusvad)
