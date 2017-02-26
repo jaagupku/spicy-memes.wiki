@@ -32,7 +32,7 @@ Henri-Martin Jaakson -
 
 ## Ajakava
 
-### Punkte kokku **152.6p** / 3 = 50.8667p 
+### Punkte kokku **155.6p** / 3 = 51.8667p 
 
 ### Etapp 1 - Kokku: **10p**
 
@@ -74,10 +74,11 @@ Henri-Martin Jaakson -
 * Aknasuuruste tugi (**1p**)
 * Heade praktikate järgimine (**3p**)
 
-### Etapp 4 - Kokku: **20p**
+### Etapp 4 - Kokku: **23p**
 
 * 1.6 Interaktiivne ehk rakendusesisene abiinfo (**1p**)
 * [1.7 AJAX viited (bookmarks)](https://courses.cs.ut.ee/2017/vl/spring/Main/AJAX) (**1p**)
+* [2.6 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust](https://courses.cs.ut.ee/2017/vl/spring/Main/Offline) (**3p**)
 * 2.7 XML-põhiste keelte kooskasutus (**3p**)
 * 2.8 Mitmekeelne kasutajaliides (**3p**)
 * [(X)HTML kehtivus](https://courses.cs.ut.ee/2017/vl/spring/Main/Kehtivus) (**2p**)
