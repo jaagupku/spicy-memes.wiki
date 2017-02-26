@@ -22,23 +22,10 @@ XHTML + CSS + Javascript + XSLT + PHP + MySQL
 
 ## Meeskond ja rollid
 
-Jaagup Kuhi, Agu-Art Annuk, Henri-Martin Jaakson
-
-_Kuidas te näete et teie meeskonnas rollid jagunevad? Kes tegeleb millega meeskonnas? Kas keegi pühendub rohkem välimusele ja keegi teine loogikale? Või tehakse kõike võrdselt?_
-
-Rollide jaotamine on keerukas, sest kõik tahavad kõigest midagi õppida ja oma käe külge lüüa. Aga võimalik, et keegi tegeleb rohkem html ja css-iga, keegi andmebaasiga, keegi javascriptiga jne.
-
-_Kes on projekti juht? Või eksperimenteerite ilma juhita?_
-
-Projekti juhti pole. Kõik otsused võetakse vastu üheskoos. 
-
-_Kuidas jaotate ülesandeid?_
-
-Ülesandeid jaotame githubi haldusvahendeid kasutades. 
-
-_Palju aega keegi saab panustada projekti? Kas kellegil on alguse poole rohkem aega ja lõpu poole vähem? Kas tulete kokku laupäeviti, et arendada või teeb igaüks oma kodus?_
-
-Püüame jaotada ülesanded nii, et kõik saaksid panustada projekti võrdselt aega. Arendamine toimub niiviisi, et igaüks oma kodus, suhtlemiseks internet, discord channel (vahepeal ilmselt trehvab ka koolis vms)
+Meeskonda kuuluvad Jaagup Kuhi, Agu-Art Annuk ja Henri-Martin Jaakson. Rollide jaotuse suhtes püüame olla avatud. See tähendab, et kõikidel on võimalus õppida ja arendada oma oskusi erinevates valdkondades, seda muidugi mõistlikes piirides. Kui keegi leiab enda jaoks midagi meelepärast, siis lasta temal spetsialiseeruda.
+Projektijuhti kui niisugust me ei vali. Eksperimenteerime ilma. Otsuseid võtame vastu üheskoos ja laseme kõikidel sõna sekka öelda.
+Tööülesanded oleme jaotanud ära GitHubis. Igale ühele eraldi issued või siis mõningad ka üheskoos. Püüame teha nii, et kõik saaksid võrdselt palju aega ja vaeva panustada. 
+Projekti üldine arendamine toimub kõikidel oma kodus. Suhtlemiseks kasutame ühist serverit Discordis. Kõik on enamjaolt vaid ühe sõnumi kaugusel ja hoiavad üksteist kõigega kursis. Nii peaks saama kõik õigeks ajaks tehtud.
 
 ## Tööülesannete jaotus
 
