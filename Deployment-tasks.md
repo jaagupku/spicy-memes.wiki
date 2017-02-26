@@ -4,6 +4,7 @@
 2. Start [XAMPP](https://www.apachefriends.org/index.html) Apache and MySQL services.
 3. Start [ngrok](https://ngrok.com/) tunnel to localhost by `ngrok http 80` and copy link at `Forwarding http://*******.ngrok.io`
 4. Validate [HTML Validator](http://validator.w3.org/) and [CSS Validator](http://jigsaw.w3.org/css-validator/) by entering `http://*******.ngrok.io` link.
+5. [WCAG 2.0 validator](http://achecker.ca/checker/index.php)
 
 ## Step 2 - Fix HTML and/or CSS
 
