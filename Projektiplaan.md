@@ -28,6 +28,8 @@ Henri-Martin Jaakson -
 
 ## Tööülesannete jaotus
 
+[Github Issues](https://github.com/jaagupku/spicy-memes/issues)
+
 ## Ajakava
 
 ### Punkte kokku **152.6p** / 3 = 50.8667p 
