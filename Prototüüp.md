@@ -19,7 +19,7 @@ Sisse logimata pole võimalik reportida. Jagamiseks sotsiaalmeedias saab vajutad
 
 # Meemide lisamise lehekülg (peab olema sisse logitud)
 ![lisamise lehekülg](http://i.imgur.com/ZDXGgWt.png)
-Peab olema sisse logitud. Vastasel korral visatakse sign up ja log in pop-up page.
+Lisama pääsevad vaid sisse logitud kasutajad.
 
 # Oma kasutaja lehekülg (oma kasutaja)
 ![kasutaja lehekülg (oma)](http://i.imgur.com/VbEcpKp.png)
