@@ -9,6 +9,7 @@ Clone the git repository
 1. Download and install [XAMPP](https://www.apachefriends.org/index.html)
 2. Change project folder in apache config.
 Config file is at `..\xampp\apache\conf\httpd.conf`, change values `DocumentRoot "your project location here"` and `<Directory "your project location here"`
+
 ![Config changes](http://i.imgur.com/vOr0jhk.png)
 
 ## Setting up database
