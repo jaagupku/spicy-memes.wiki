@@ -1,0 +1,38 @@
+## Getting the code
+
+Clone the git repository 
+
+    $ git clone https://github.com/jaagupku/spicy-memes.git
+
+## Set up apache
+
+1. Download and install [XAMPP](https://www.apachefriends.org/index.html)
+2. Change project folder in apache config.
+Config file is at `..\xampp\apache\conf\httpd.conf`, change values `DocumentRoot "your project location here"` and `<Directory "your project location here"`
+![Config changes](http://i.imgur.com/vOr0jhk.png)
+
+## Setting up database
+
+Launch XAMPP and start Apache and MySQL services. Then go to `localhost/phpmyadmin` in your browser. There create new database. Select created database and from menu import `..\sql\spicymemes_structure.sql` and for test data import `..\sqlspicymemes_test_data.sql`.
+
+Now enter database details in database config file at `..\application\config\database.php` ([in depth](https://www.codeigniter.com/user_guide//database/configuration.html)).
+
+## Cloudinary API details
+
+Create new config file in `..\application\config\` folder with name `cloudinary.php`. Copy paste code below in there.
+
+    <?php
+    defined('BASEPATH') OR exit('No direct script access allowed');
+    \Cloudinary::config(array(
+        'cloud_name' => 'Cloud name here',
+        'api_key' => 'API Key here',
+        'api_secret' => 'API Secret here'
+    ));
+    ?>
+
+If you are not part of development team, then you have to create your own [Cloudinary](http://cloudinary.com/) account and change picture meme test data.
+
+## Testing your installation
+
+Start XAMPP Apache and MySQL services, if you have not done so already.
+Open your browser and type `localhost` in address. You should see webapp.
