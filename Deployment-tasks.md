@@ -27,8 +27,9 @@
 1. Commit fixes if necessary and close `ngrok` tunnel with `Ctrl+C`.
 2. Now everything should be finished to deploy the phase.
 3. Add git tag by `git tag -a etapp-X -m "Etapp X done"` and then `git push --tags`
-4. Deploy git repository by FTP (SFTP) (If you are not at UNI then you need to use [OpenVPN](https://wiki.ut.ee/pages/viewpage.action?pageId=17105602)).
-5. Check if everything worked by going to [http://spicymemes.cs.ut.ee/](http://spicymemes.cs.ut.ee/).
-6. ???
-7. Profit
+4. Change `$config['base_url'] = 'http://localhost/';` at `/application/config` and enter server database details in database config.
+5. Deploy git repository by FTP (SFTP) (If you are not at UNI then you need to use [OpenVPN](https://wiki.ut.ee/pages/viewpage.action?pageId=17105602)).
+6. Check if everything worked by going to [http://spicymemes.cs.ut.ee/](http://spicymemes.cs.ut.ee/).
+7. ???
+8. Profit
 
