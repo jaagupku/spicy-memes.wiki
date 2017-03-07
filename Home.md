@@ -1,5 +1,7 @@
 ![Spicy Memes logo](http://i.imgur.com/aseW37p.png)
 
+Esitatud lahendusvõtted:
+
 # 1. Etapp
 
 * 3.6 [[Projektiplaan]]
