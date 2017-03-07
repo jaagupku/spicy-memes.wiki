@@ -7,3 +7,6 @@
 * 2.10 [[Prototüüp]]
 
 # 2. Etapp
+* 1.1 [Andmete salvestamine andmebaasi](https://github.com/jaagupku/spicy-memes/wiki/Andmebaasi-lahendusv%C3%B5tted#11-andmete-salvestamine-andmebaasi)
+* 1.2 [Andmebaasi andmete esitamine](https://github.com/jaagupku/spicy-memes/wiki/Andmebaasi-lahendusv%C3%B5tted#12-andmebaasi-andmete-esitamine)
+* 1.3 [Agregeeritud andmete esitamine](https://github.com/jaagupku/spicy-memes/wiki/Andmebaasi-lahendusv%C3%B5tted#13-agregeeritud-andmete-esitamine)
