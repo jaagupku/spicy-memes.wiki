@@ -4,3 +4,4 @@
   * [[Prototüüp]]
 - **Etapp 2**
   * [[Andmebaasi lahendusvõtted]]
+  * [[Autoriseerimine]]
