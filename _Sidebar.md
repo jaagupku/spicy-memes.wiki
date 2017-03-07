@@ -1,4 +1,5 @@
 - **[[Home]]**
+- **[Testkeskkond](http://spicymemes.cs.ut.ee/)**
 - **Etapp 1**
   * [[Projektiplaan]]
   * [[Prototüüp]]
