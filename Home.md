@@ -12,6 +12,7 @@ Esitatud lahendusvõtted:
 * 1.1 [Andmete salvestamine andmebaasi](https://github.com/jaagupku/spicy-memes/wiki/Andmebaasi-lahendusv%C3%B5tted#11-andmete-salvestamine-andmebaasi)
 * 1.2 [Andmebaasi andmete esitamine](https://github.com/jaagupku/spicy-memes/wiki/Andmebaasi-lahendusv%C3%B5tted#12-andmebaasi-andmete-esitamine)
 * 1.3 [Agregeeritud andmete esitamine](https://github.com/jaagupku/spicy-memes/wiki/Andmebaasi-lahendusv%C3%B5tted#13-agregeeritud-andmete-esitamine)
+* 1.4 Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele
 * 1.9 [[CDN failide test]]
 * 2.9 [[Autoriseerimine]] (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)
 * 3.5 [Rakenduse ülesseadmine testkeskkonda](http://spicymemes.cs.ut.ee/)
