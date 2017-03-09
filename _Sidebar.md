@@ -6,3 +6,4 @@
 - **Etapp 2**
   * [[Andmebaasi lahendusvõtted]]
   * [[Autoriseerimine]]
+  * [[CDN failide test]]
