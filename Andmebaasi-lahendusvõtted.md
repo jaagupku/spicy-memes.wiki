@@ -1,6 +1,6 @@
 ## 1.1 Andmete salvestamine andmebaasi
 
-Andmete salvestamine on teostatud protseduuridega. [Link andmebaasi .sql faili]() ja [link koodis kasutatud kohtadesse]().
+Andmete salvestamine on teostatud protseduuridega. [Link andmebaasi .sql faili](https://github.com/jaagupku/spicy-memes/blob/etapp-2/sql/spicymemes_structure.sql#L27-L35) ja [model](https://github.com/jaagupku/spicy-memes/blob/etapp-2/application/models/Meme_model.php#L12-L18) [kontroller](https://github.com/jaagupku/spicy-memes/blob/etapp-2/application/controllers/Upload.php#L83), 
 
     CREATE  PROCEDURE sp_add_comment (IN a_meme_id INT, IN a_user_id INT, IN a_message TEXT CHARSET utf8)
     INSERT INTO comments (Id, Meme_Id, User_Id, Message, Date, Points) VALUES (NULL, a_meme_id, a_user_id, a_message, CURRENT_TIMESTAMP, 0);
@@ -14,7 +14,7 @@ Andmete salvestamine on teostatud protseduuridega. [Link andmebaasi .sql faili](
 
 ## 1.2 Andmebaasi andmete esitamine
 
-Andmeid esitatakse läbi vaadete. Anmebaasi .sql struktuuri [link](), link [Memes_model.php](), controller [link]().
+Andmeid esitatakse läbi vaadete. Anmebaasi .sql struktuuri [link](https://github.com/jaagupku/spicy-memes/blob/etapp-2/sql/spicymemes_structure.sql#L240-L320), link [Memes_model.php](https://github.com/jaagupku/spicy-memes/blob/etapp-2/application/models/Meme_model.php#L42-L59), controller [link](https://github.com/jaagupku/spicy-memes/blob/etapp-2/application/controllers/Main.php#L14-L24)..
 
     CREATE VIEW v_comments AS 
         SELECT comments.Id, comments.Meme_Id, comments.User_Id ,users.User_Name, comments.Message, comments.Points, users.ProfileImg_Id 
@@ -27,7 +27,7 @@ Andmeid esitatakse läbi vaadete. Anmebaasi .sql struktuuri [link](), link [Meme
 
 ## 1.3 Agregeeritud andmete esitamine
 
-[Link]() model faili, [link]() controller faili.
+[Link](https://github.com/jaagupku/spicy-memes/blob/etapp-2/application/models/User_model.php#L16-L18) model faili, [link](https://github.com/jaagupku/spicy-memes/blob/etapp-2/application/controllers/Users.php#L78-L86) controller faili. [link](https://github.com/jaagupku/spicy-memes/blob/etapp-2/sql/spicymemes_structure.sql#L50-L51) .sql faili
 
     CREATE  PROCEDURE sp_user_total_memes (IN a_user_id INT)
     SELECT meme.Data_Type, COUNT(*) AS `count` FROM meme WHERE meme.User_Id=a_user_id GROUP BY meme.Data_Type;
