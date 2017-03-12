@@ -13,7 +13,7 @@ Esitatud lahendusvõtted:
 * 1.2 [Andmebaasi andmete esitamine](https://github.com/jaagupku/spicy-memes/wiki/Andmebaasi-lahendusv%C3%B5tted#12-andmebaasi-andmete-esitamine)
 * 1.3 [Agregeeritud andmete esitamine](https://github.com/jaagupku/spicy-memes/wiki/Andmebaasi-lahendusv%C3%B5tted#13-agregeeritud-andmete-esitamine)
 * 1.4 Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele [viide koodi](https://github.com/jaagupku/spicy-memes/blob/etapp-2/assets/js/voting.js)
-* 1.5 [Leheosade hilisem laadimine]()
+* 1.5 [Leheosade hilisem laadimine](https://github.com/jaagupku/spicy-memes/wiki/AJAX-kasutamine#15-leheosade-hilisem-laadimine)
 * 1.6 Interaktiivne ehk rakendusesisene abiinfo (meemi lisamisel) [viide koodi](https://github.com/jaagupku/spicy-memes/blob/etapp-2/application/views/pages/addmeme.php#L11-L14)
 * 1.8 [Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)](https://github.com/jaagupku/spicy-memes/wiki/Autoriseerimine#18-meldimise-ik-log-in-j%C3%A4rel-n%C3%A4idatakse-lehte-millele-kasutaja-soovis-minna-st-millele-viidati)
 * 1.9 CDN failide test [viide koodi](https://github.com/jaagupku/spicy-memes/blob/etapp-2/application/views/pages/footer.php#L2-L5)
