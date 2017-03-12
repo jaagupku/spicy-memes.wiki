@@ -1,6 +1,6 @@
 ## 1.1 Andmete salvestamine andmebaasi
 
-Andmete salvestamine on teostatud protseduuridega. [Link andmebaasi .sql faili](https://github.com/jaagupku/spicy-memes/blob/etapp-2/sql/spicymemes_structure.sql#L27-L35) ja [model](https://github.com/jaagupku/spicy-memes/blob/etapp-2/application/models/Meme_model.php#L12-L18) [kontroller](https://github.com/jaagupku/spicy-memes/blob/etapp-2/application/controllers/Upload.php#L83), 
+Andmete salvestamine on teostatud protseduuridega. [Link andmebaasi .sql faili](https://github.com/jaagupku/spicy-memes/blob/etapp-2/sql/spicymemes_structure.sql#L27-L35) ja [model](https://github.com/jaagupku/spicy-memes/blob/etapp-2/application/models/Meme_model.php#L12-L18) ning [kontroller](https://github.com/jaagupku/spicy-memes/blob/etapp-2/application/controllers/Upload.php#L83).
 
     CREATE  PROCEDURE sp_add_comment (IN a_meme_id INT, IN a_user_id INT, IN a_message TEXT CHARSET utf8)
     INSERT INTO comments (Id, Meme_Id, User_Id, Message, Date, Points) VALUES (NULL, a_meme_id, a_user_id, a_message, CURRENT_TIMESTAMP, 0);
