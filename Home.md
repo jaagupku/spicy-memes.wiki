@@ -13,10 +13,10 @@ Esitatud lahendusvõtted:
 * 1.2 [Andmebaasi andmete esitamine](https://github.com/jaagupku/spicy-memes/wiki/Andmebaasi-lahendusv%C3%B5tted#12-andmebaasi-andmete-esitamine)
 * 1.3 [Agregeeritud andmete esitamine](https://github.com/jaagupku/spicy-memes/wiki/Andmebaasi-lahendusv%C3%B5tted#13-agregeeritud-andmete-esitamine)
 * 1.4 Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele
-* 1.5 Leheosade hilisem laadimine
+* 1.5 [[Leheosade hilisem laadimine]]
 * 1.6 Interaktiivne ehk rakendusesisene abiinfo
-* 1.8 Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)
-* 1.9 [[CDN failide test]]
-* 2.4 AJAX kasutamine
+* 1.8 [Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)](https://github.com/jaagupku/spicy-memes/wiki/Autoriseerimine#)
+* 1.9 CDN failide test
+* 2.4 [[AJAX kasutamine]]
 * 2.9 [[Autoriseerimine]] (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)
 * 3.5 [Rakenduse ülesseadmine testkeskkonda](http://spicymemes.cs.ut.ee/)
