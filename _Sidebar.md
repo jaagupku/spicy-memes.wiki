@@ -6,4 +6,4 @@
 - **[Etapp 2](https://github.com/jaagupku/spicy-memes/wiki#2-etapp)**
   * [[Andmebaasi lahendusvõtted]]
   * [[Autoriseerimine]]
-  * [[CDN failide test]]
+  * [[AJAX kasutamine]]
