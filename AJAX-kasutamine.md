@@ -4,14 +4,14 @@ Kasutame XML ja XSLT kombinatsiooni, sest me uuendame lehe alamosa. Kui kasutaja
 
 Lehte alla poole kerides laetakse uusi meeme ülal kirjeldatud AJAXiga. [viide koodi](https://github.com/jaagupku/spicy-memes/blob/etapp-2/assets/js/main.js#L5-L15)
 
-    function yHandler(){
-    	    var body =document.getElementById('memebody');
-	    var contentHeight = body.offsetHeight;
-	    var y = window.pageYOffset + window.innerHeight;
-	    if(y + 400 >= contentHeight){
+    function yHandler() {
+    	var body =document.getElementById('memebody');
+    	var contentHeight = body.offsetHeight;
+        var y = window.pageYOffset + window.innerHeight;
+        if(y + 400 >= contentHeight){
             window.onscroll = null;
             if ($('.meme').length < 50) {
-  		loadMore();
+                loadMore();
             }
         }
     }
