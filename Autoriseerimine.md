@@ -1,6 +1,8 @@
 ## 2.9 Ainult meldinutele kättesaadav funktsionaalsus ja sisu
 
-Autoriseeritud kasutajatad saavad lisada meeme ning kommentaare. Autoriseerimata kasutajatel puuduvad link meemi lisamiseks, ning kui ta kirjutab `/index.php/meme/add`, siis suunatakse ta `/index.php/login`. Meemi vaatamise lehel autoriseerimata kasutajal puudub võimalus kommentaari lisada.
+Autoriseeritud kasutajatad saavad lisada meeme ning kommentaare. Autoriseerimata kasutajatel puudub link meemi lisamiseks, ning kui ta kirjutab `/index.php/meme/add`, siis suunatakse ta `/index.php/login`. Meemi vaatamise lehel autoriseerimata kasutajal puudub võimalus kommentaari lisada.
+
+Ainult meldinud kasutajad saavad lisada kommentaare, ning üles/alla hääletada.
 
 ## 1.8 Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)
 
