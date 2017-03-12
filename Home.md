@@ -15,7 +15,7 @@ Esitatud lahendusvõtted:
 * 1.4 Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele
 * 1.5 [[Leheosade hilisem laadimine]]
 * 1.6 Interaktiivne ehk rakendusesisene abiinfo
-* 1.8 [Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)](https://github.com/jaagupku/spicy-memes/wiki/Autoriseerimine#)
+* 1.8 [Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)](https://github.com/jaagupku/spicy-memes/wiki/Autoriseerimine#18-meldimise-ik-log-in-j%C3%A4rel-n%C3%A4idatakse-lehte-millele-kasutaja-soovis-minna-st-millele-viidati)
 * 1.9 CDN failide test
 * 2.4 [[AJAX kasutamine]]
 * 2.9 [[Autoriseerimine]] (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)
