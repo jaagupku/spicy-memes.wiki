@@ -8,4 +8,4 @@ Ainult meldinud kasutajad saavad lisada kommentaare, ning üles/alla hääletada
 
 [Link1](https://github.com/jaagupku/spicy-memes/blob/etapp-2/application/controllers/Users.php#L108)
 
-Ja kontrolleris, vaate laadimise juures on [Link2](https://github.com/jaagupku/spicy-memes/blob/etapp-2/application/controllers/Meme.php#L57)
+Ja kontrolleris, iga vaate laadimise juures on [Link2](https://github.com/jaagupku/spicy-memes/blob/etapp-2/application/controllers/Meme.php#L57)
