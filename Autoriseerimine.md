@@ -6,6 +6,8 @@ Ainult meldinud kasutajad saavad lisada kommentaare, ning üles/alla hääletada
 
 ## 1.8 Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)
 
+Näide: [http://spicymemes.cs.ut.ee/index.php/meme/add](http://spicymemes.cs.ut.ee/index.php/meme/add), suunab logimata kasutaja logimis lehele, ja pärast logimist tagasi meemi lisamis lehele.
+
 [Link1](https://github.com/jaagupku/spicy-memes/blob/etapp-2/application/controllers/Users.php#L108)
 
 Ja kontrolleris, iga vaate laadimise juures on [Link2](https://github.com/jaagupku/spicy-memes/blob/etapp-2/application/controllers/Meme.php#L57)
