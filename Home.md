@@ -20,3 +20,6 @@ Esitatud lahendusvõtted:
 * 2.4 [[AJAX kasutamine]]
 * 2.9 [[Autoriseerimine]] (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)
 * 3.5 [Rakenduse ülesseadmine testkeskkonda](http://spicymemes.cs.ut.ee/)
+
+# 3. Etapp
+* 2.3 Autentimine (Facebook)
