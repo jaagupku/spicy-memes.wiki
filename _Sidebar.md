@@ -7,3 +7,5 @@
   * [[Andmebaasi lahendusvõtted]]
   * [[Autoriseerimine]]
   * [[AJAX kasutamine]]
+- **[Etapp 3](https://github.com/jaagupku/spicy-memes/wiki#3-etapp)**
+  * [Autentimine (Facebook)](https://github.com/jaagupku/spicy-memes/wiki/Autoriseerimine#23-autentimine-facebook)
