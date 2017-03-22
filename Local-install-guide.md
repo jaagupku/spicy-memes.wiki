@@ -33,6 +33,18 @@ Create new config file in `..\application\config\` folder with name `cloudinary.
 
 If you are not part of development team, then you have to create your own [Cloudinary](http://cloudinary.com/) account and change picture meme test data.
 
+## Facebook API config
+
+Create new config file in `..\application\config\` folder with name `facebook.php`. Copy paste code below in there.
+
+    <?php
+    defined('BASEPATH') OR exit('No direct script access allowed');
+    define("API_VERSION", "{version}");
+    define("FB_API_KEY", "{facebook app id}");
+    define("FB_API_SECRET", "{facebook api secret}");
+
+And fill in the details.
+
 ## Testing your installation
 
 Start XAMPP Apache and MySQL services, if you have not done so already.
