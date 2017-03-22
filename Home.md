@@ -22,4 +22,5 @@ Esitatud lahendusvõtted:
 * 3.5 [Rakenduse ülesseadmine testkeskkonda](http://spicymemes.cs.ut.ee/)
 
 # 3. Etapp
+* 2.1 Andmete surumine
 * 2.3 Autentimine (Facebook)
