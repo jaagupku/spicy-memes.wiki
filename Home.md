@@ -24,3 +24,4 @@ Esitatud lahendusvõtted:
 # 3. Etapp
 * 2.1 Andmete surumine
 * 2.3 Autentimine (Facebook)
+* 2.5 Veebilehel sisu esitamine kaardil
