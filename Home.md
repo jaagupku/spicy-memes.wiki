@@ -24,7 +24,7 @@ Esitatud lahendusvõtted:
 # 3. Etapp
 * 2.1 Andmete surumine [(pollimisega)](https://github.com/jaagupku/spicy-memes/blob/etapp-3/assets/js/polling.js), [kontroller](https://github.com/jaagupku/spicy-memes/blob/etapp-3/application/controllers/Main.php#L25-L42), [https://spicymemes.cs.ut.ee/new](https://spicymemes.cs.ut.ee/new), uued lisatud meemid surutakse browserisse.
 * 2.2 Pangalingi kasutamine, ([viide koodi](https://github.com/jaagupku/spicy-memes/blob/etapp-3/application/views/pages/about-us.php#L32-L125)) ([https://spicymemes.cs.ut.ee/aboutus](https://spicymemes.cs.ut.ee/aboutus)) lehel saab teha annetusi.
-* 2.3 [Autentimine (Facebook)](https://github.com/jaagupku/spicy-memes/wiki/Autoriseerimine#23-autentimine-facebook)
+* 2.3 [Autentimine (Facebook)](https://github.com/jaagupku/spicy-memes/wiki/Autoriseerimine#23-autentimine-facebook-kood-php-javascript)
 * 2.5 Veebilehel sisu esitamine kaardil, [kood](https://github.com/jaagupku/spicy-memes/blob/etapp-3/assets/js/googlemap.js)
 
 # 4. Etapp
