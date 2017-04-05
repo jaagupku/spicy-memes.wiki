@@ -28,3 +28,6 @@ Esitatud lahendusvõtted:
 * 2.5 Veebilehel sisu esitamine kaardil, [kood](https://github.com/jaagupku/spicy-memes/blob/etapp-3/assets/js/googlemap.js)
 
 # 4. Etapp
+
+* 2.7 XML-põhiste keelte kooskasutus
+* 2.8 Mitmekeelne kasutajaliides
