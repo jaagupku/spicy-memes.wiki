@@ -33,3 +33,9 @@ Esitatud lahendusvõtted:
 * 2.6 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust
 * 2.7 XML-põhiste keelte kooskasutus
 * 2.8 Mitmekeelne kasutajaliides
+
+# 5. Etapp
+
+# 6. Etapp
+
+# 7. Etapp
