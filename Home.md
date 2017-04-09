@@ -29,7 +29,7 @@ Esitatud lahendusvõtted:
 
 # 4. Etapp
 
-* 1.7 AJAX viited (bookmarks) [profile.js](https://github.com/jaagupku/spicy-memes/blob/etapp-4/assets/js/profile.js), [https://spicymemes.cs.ut.ee/profile/test](https://spicymemes.cs.ut.ee/profile/test) kasutaja profiili saab tema poolt lisatud meeme sorteerida ajaxiga.
+* 1.7 AJAX viited (bookmarks) [profile.js](https://github.com/jaagupku/spicy-memes/blob/etapp-4/assets/js/profile.js#L22-L25), [https://spicymemes.cs.ut.ee/profile/test](https://spicymemes.cs.ut.ee/profile/test) kasutaja profiili saab tema poolt lisatud meeme sorteerida ajaxiga.
 * 2.6 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust, [comments.js](https://github.com/jaagupku/spicy-memes/blob/etapp-4/assets/js/comments.js), ilma võrguühenduseta salvestatakse lisatud kommentaarid local storagesse. Pärast ühenduse tagasi saamist, laetakse need üles.
 * 2.7 XML-põhiste keelte kooskasutus, [meme.xsl](https://github.com/jaagupku/spicy-memes/blob/etapp-4/assets/xlst/meme_en.xsl), [meme_xml.php](https://github.com/jaagupku/spicy-memes/blob/etapp-4/application/views/pages/meme_xml.php). Millegipärast jäi see teises ja kolmandas etapis esitamata.
 * 2.8 Mitmekeelne kasutajaliides - võimalus valida eesti ja inglise keele vahel
