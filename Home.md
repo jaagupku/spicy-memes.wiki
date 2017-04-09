@@ -29,6 +29,7 @@ Esitatud lahendusvõtted:
 
 # 4. Etapp
 
+* 1.6 Interaktiivne ehk rakendusesisene abiinfo
 * 2.6 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust
 * 2.7 XML-põhiste keelte kooskasutus
 * 2.8 Mitmekeelne kasutajaliides
