@@ -34,6 +34,8 @@ Esitatud lahendusvõtted:
 * 2.7 XML-põhiste keelte kooskasutus, [meme.xsl](https://github.com/jaagupku/spicy-memes/blob/etapp-4/assets/xlst/meme_en.xsl), [meme_xml.php](https://github.com/jaagupku/spicy-memes/blob/etapp-4/application/views/pages/meme_xml.php). Millegipärast jäi see teises ja kolmandas etapis esitamata.
 * 2.8 Mitmekeelne kasutajaliides - võimalus valida eesti ja inglise keele vahel
 
+Lisaks on footerisse lisatud site-map
+
 # 5. Etapp
 
 # 6. Etapp
