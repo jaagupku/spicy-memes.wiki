@@ -39,6 +39,8 @@ Lisaks on footerisse lisatud site-map
 # 5. Etapp
 * 3.2 [[Päringute arvu ja mahu piiramine]]
 
+Funktsionaalsustest: Reportimine, admin kasutajal võimalus reporte hallata, kommentaare kustutada, kasutajaid kustutada.
+
 # 6. Etapp
 
 # 7. Etapp
