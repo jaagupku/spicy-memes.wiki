@@ -14,13 +14,17 @@
 | 1 | / (18.8 kB, 245ms)    | /                  |
 
 ### Lahendused, mida soovitati kasutada lehe optimeerimiseks või mille kasutamist kaaluti optimeerimise käigus
-* 1 
-* 2
-* 3
-* 4
+* Eliminate render-blocking JavaScript and CSS in above-the-fold content
+* Enable compression
+* Leverage browser caching
+* Minify HTML
+* Minify CSS
+* Minify JavaScript
 
 ### Lahendus võeti kasutusele või mitte
-* 1
-* 2
-* 3
-* 4
+* Eliminate render-blocking JavaScript and CSS in above-the-fold content
+* Enable compression
+* Leverage browser caching
+* Minify HTML
+* Minify CSS
+* Minify JavaScript
