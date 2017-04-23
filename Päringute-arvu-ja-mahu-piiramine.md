@@ -5,7 +5,7 @@ Kasutasin [https://tools.pingdom.com](https://tools.pingdom.com) /new lehel, kus
 | Näitaja                       | Enne                   | Pärast       |
 |-------------------------------|------------------------|--------------|
 | Alla laetavate elementide arv | 69                     | 18           |
-| PageSpeedi indeks             | 58/72 (mobile/desktop) | 83/93        |
+| PageSpeedi indeks             | 58/72 (mobile/desktop) | 83/94        |
 | Pingdom performance grade     | 80 - 82                | 96           |
 | Lehe esitamiseks kulunud aeg  | 2.1s += 0.2            | 0.42s +- 0.2 |
 | Lehe andme maht               | 1.25 MB                | 378.9 kB     |
