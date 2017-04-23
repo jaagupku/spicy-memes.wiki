@@ -1,6 +1,6 @@
 ### Näitajad
 
-Kasutasin [https://tools.pingdom.com](https://tools.pingdom.com) /new lehel, kus on 3 pilti ja 2 videot.
+Kasutasin [https://tools.pingdom.com](https://tools.pingdom.com) /new lehel (ilma HTTPS-ita), kus on 3 pilti ja 2 videot.
 
 | Näitaja                       | Enne                   | Pärast       |
 |-------------------------------|------------------------|--------------|
