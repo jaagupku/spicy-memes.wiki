@@ -30,6 +30,6 @@ Kasutasin [https://tools.pingdom.com](https://tools.pingdom.com) /new lehel, kus
 * Minify HTML [link](https://github.com/jaagupku/spicy-memes/commit/99a8f003a408c111171ce57ad0b8ccddbc8007c3) ("new" faili suurus nüüd 12.5 kB (enne 15.3 kB))
 * Minify CSS
 * Minify JavaScript
-* Make fewer HTTP requests ([link](https://github.com/jaagupku/spicy-memes/commit/48162aa2fcb1568446e713a80d6140adb6afe5a1) ja [link](https://github.com/jaagupku/spicy-memes/commit/9fc403a8dca4bbd7369f8259c3a35b49663a60e7)), [link](https://github.com/jaagupku/spicy-memes/commit/b2e8647279f62a1e7e759b7da28cdd6066e3f600)
+* Make fewer HTTP requests ([link](https://github.com/jaagupku/spicy-memes/commit/48162aa2fcb1568446e713a80d6140adb6afe5a1) ja [link](https://github.com/jaagupku/spicy-memes/commit/9fc403a8dca4bbd7369f8259c3a35b49663a60e7)), [link](https://github.com/jaagupku/spicy-memes/commit/b2e8647279f62a1e7e759b7da28cdd6066e3f600) (alla laetavate elementide arv 18 (enne 69))
 
 \* kaasa arvatud minify HTML
