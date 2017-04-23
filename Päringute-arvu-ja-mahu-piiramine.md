@@ -11,9 +11,8 @@ Kasutasin [https://tools.pingdom.com](https://tools.pingdom.com) /new lehel, kus
 | Lehe andme maht               | 1.25 MB                | 379.7 kB |
 
 ### Alla laetud elemendid
-Enne:
-
-Pärast:
+[Enne](https://github.com/jaagupku/spicy-memes/blob/master/wiki/before.pdf)
+[Pärast](https://github.com/jaagupku/spicy-memes/blob/master/wiki/after.pdf)
 
 ### Lahendused, mida soovitati kasutada lehe optimeerimiseks või mille kasutamist kaaluti optimeerimise käigus
 * Eliminate render-blocking JavaScript and CSS in above-the-fold content
@@ -26,9 +25,9 @@ Pärast:
 
 ### Lahendus võeti kasutusele või mitte
 * Eliminate render-blocking JavaScript and CSS in above-the-fold content
-* Enable compression
-* Leverage browser caching
-* Minify HTML
+* Enable compression [link](https://github.com/jaagupku/spicy-memes/commit/97ca148d0ef9ae2adc45c719d35ae3722f036a80)
+* Leverage browser caching [link](https://github.com/jaagupku/spicy-memes/commit/a2ef529e7a6e5263997b0647cb173c430fe3e69d)
+* Minify HTML [link](https://github.com/jaagupku/spicy-memes/commit/99a8f003a408c111171ce57ad0b8ccddbc8007c3)
 * Minify CSS
 * Minify JavaScript
-* Make fewer HTTP requests
+* Make fewer HTTP requests [link](https://github.com/jaagupku/spicy-memes/commit/48162aa2fcb1568446e713a80d6140adb6afe5a1), [link](https://github.com/jaagupku/spicy-memes/commit/b2e8647279f62a1e7e759b7da28cdd6066e3f600)
