@@ -25,9 +25,11 @@ Kasutasin [https://tools.pingdom.com](https://tools.pingdom.com) /new lehel, kus
 
 ### Lahendus võeti kasutusele või mitte
 * Eliminate render-blocking JavaScript and CSS in above-the-fold content
-* Enable compression [link](https://github.com/jaagupku/spicy-memes/commit/97ca148d0ef9ae2adc45c719d35ae3722f036a80)
+* Enable compression [link](https://github.com/jaagupku/spicy-memes/commit/97ca148d0ef9ae2adc45c719d35ae3722f036a80) (lehe admete maht 1.11 MB\* (enne 1.25MB)
 * Leverage browser caching [link](https://github.com/jaagupku/spicy-memes/commit/a2ef529e7a6e5263997b0647cb173c430fe3e69d)
-* Minify HTML [link](https://github.com/jaagupku/spicy-memes/commit/99a8f003a408c111171ce57ad0b8ccddbc8007c3)
+* Minify HTML [link](https://github.com/jaagupku/spicy-memes/commit/99a8f003a408c111171ce57ad0b8ccddbc8007c3) ("new" faili suurus nüüd 12.5 kB (enne 15.3 kB))
 * Minify CSS
 * Minify JavaScript
 * Make fewer HTTP requests [link](https://github.com/jaagupku/spicy-memes/commit/48162aa2fcb1568446e713a80d6140adb6afe5a1), [link](https://github.com/jaagupku/spicy-memes/commit/b2e8647279f62a1e7e759b7da28cdd6066e3f600)
+
+\* kaasa arvatud minify HTML
