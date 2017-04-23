@@ -11,4 +11,4 @@
   * [Autentimine (Facebook)](https://github.com/jaagupku/spicy-memes/wiki/Autoriseerimine#23-autentimine-facebook-kood-php-javascript)
 - **[Etapp 4](https://github.com/jaagupku/spicy-memes/wiki#4-etapp)**
 - **[Etapp 5](https://github.com/jaagupku/spicy-memes/wiki#5-etapp)**
-  * [Päringute arvu ja mahu piiramine](https://github.com/jaagupku/spicy-memes/wiki/P%C3%A4ringute-arvu-ja-mahu-piiramine)
+  * [[Päringute arvu ja mahu piiramine]]
