@@ -37,7 +37,7 @@ Esitatud lahendusvõtted:
 Lisaks on footerisse lisatud site-map
 
 # 5. Etapp
-* 3.2 [Päringute arvu ja mahu piiramine](https://github.com/jaagupku/spicy-memes/wiki/P%C3%A4ringute-arvu-ja-mahu-piiramine)
+* 3.2 [[Päringute arvu ja mahu piiramine]]
 
 # 6. Etapp
 
