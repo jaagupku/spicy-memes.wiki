@@ -8,7 +8,7 @@ Kasutasin [https://tools.pingdom.com](https://tools.pingdom.com) /new lehel, kus
 | PageSpeedi indeks             | 58/72 (mobile/desktop) | 83/93        |
 | Pingdom performance grade     | 80 - 82                | 96           |
 | Lehe esitamiseks kulunud aeg  | 2.1s += 0.2            | 0.42s +- 0.2 |
-| Lehe andme maht               | 1.25 MB                | 379.7 kB |
+| Lehe andme maht               | 1.25 MB                | 378.9 kB     |
 
 ### Alla laetud elemendid
 [Enne](https://github.com/jaagupku/spicy-memes/blob/master/wiki/before.pdf)
@@ -28,8 +28,9 @@ Kasutasin [https://tools.pingdom.com](https://tools.pingdom.com) /new lehel, kus
 * Enable compression [link](https://github.com/jaagupku/spicy-memes/commit/97ca148d0ef9ae2adc45c719d35ae3722f036a80) (lehe admete maht 1.11 MB\* (enne 1.25MB)
 * Leverage browser caching [link](https://github.com/jaagupku/spicy-memes/commit/a2ef529e7a6e5263997b0647cb173c430fe3e69d) (32 faili loeti kõvakettalt teist korda lehte laadides)
 * Minify HTML [link](https://github.com/jaagupku/spicy-memes/commit/99a8f003a408c111171ce57ad0b8ccddbc8007c3) ("new" faili suurus nüüd 12.5 kB (enne 15.3 kB))
-* Minify CSS
-* Minify JavaScript
+* Minify CSS [link](https://github.com/jaagupku/spicy-memes/commit/41409877baebff0a3b827354d5702d4c4ad5a203) (lehe suurus 0.8 kB väiksem**)
+* Minify JavaScript [link](https://github.com/jaagupku/spicy-memes/commit/41409877baebff0a3b827354d5702d4c4ad5a203) (lehe suurus 0.8 kB väiksem**)
 * Make fewer HTTP requests ([link](https://github.com/jaagupku/spicy-memes/commit/48162aa2fcb1568446e713a80d6140adb6afe5a1) ja [link](https://github.com/jaagupku/spicy-memes/commit/9fc403a8dca4bbd7369f8259c3a35b49663a60e7)), [link](https://github.com/jaagupku/spicy-memes/commit/b2e8647279f62a1e7e759b7da28cdd6066e3f600) (alla laetavate elementide arv 18 (enne 69))
 
 \* kaasa arvatud minify HTML
+\*\* nii js kui ka css on minimiseeritud
