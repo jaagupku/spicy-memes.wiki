@@ -15,11 +15,12 @@
 
 ### Lahendused, mida soovitati kasutada lehe optimeerimiseks või mille kasutamist kaaluti optimeerimise käigus
 * Eliminate render-blocking JavaScript and CSS in above-the-fold content
-* Enable compression
-* Leverage browser caching
+* Enable compression (Compress components with gzip)
+* Leverage browser caching (Add Expires headers)
 * Minify HTML
-* Minify CSS
-* Minify JavaScript
+* Minify CSS (Minify JavaScript and CSS)
+* Minify JavaScript (Minify JavaScript and CSS)
+* Make fewer HTTP requests
 
 ### Lahendus võeti kasutusele või mitte
 * Eliminate render-blocking JavaScript and CSS in above-the-fold content
@@ -28,3 +29,4 @@
 * Minify HTML
 * Minify CSS
 * Minify JavaScript
+* Make fewer HTTP requests
