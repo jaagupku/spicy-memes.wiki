@@ -24,7 +24,7 @@ Kasutasin [https://tools.pingdom.com](https://tools.pingdom.com) /new lehel, kus
 * Make fewer HTTP requests
 
 ### Lahendus võeti kasutusele või mitte
-* Eliminate render-blocking JavaScript and CSS in above-the-fold content
+* Eliminate render-blocking JavaScript and CSS in above-the-fold content (Ei võetud kasutusele, kuna kohu lehe välimus sõltub bootstrapist ja selle hilisem laadimine muudaks tunduvalt lehe kujundust)
 * Enable compression [link](https://github.com/jaagupku/spicy-memes/commit/97ca148d0ef9ae2adc45c719d35ae3722f036a80) (lehe admete maht 1.11 MB\* (enne 1.25MB)
 * Leverage browser caching [link](https://github.com/jaagupku/spicy-memes/commit/a2ef529e7a6e5263997b0647cb173c430fe3e69d) (32 faili loeti kõvakettalt teist korda lehte laadides)
 * Minify HTML [link](https://github.com/jaagupku/spicy-memes/commit/99a8f003a408c111171ce57ad0b8ccddbc8007c3) ("new" faili suurus nüüd 12.5 kB (enne 15.3 kB))
