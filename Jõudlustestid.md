@@ -1,5 +1,5 @@
 ## Apache JMeter
-### Tulemused
+### Tulemus
 ![JMeter tulemused](http://i.imgur.com/IC0Ie7H.png)
 ### Graafilisel kujul
 ![JMeter graaf](http://i.imgur.com/MuWV2dv.png)  
