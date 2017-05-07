@@ -33,4 +33,4 @@ Tulemus:
 
 [![Selenium WebDriver tulemused](http://i.imgur.com/qWpN8Lu.png)](http://i.imgur.com/qWpN8Lu.png)
 
-Skripti käivitamiseks on vaja Java JRE-d või JDK-d. Navigeerige kausta `/test` ja käivitage käsk `gradlew clean test`.
+Skripti käivitamiseks on vaja Java JRE-d või JDK-d. Navigeerige kausta `/test` ja käivitage käsk `gradlew clean test` (Töötab ainult Windowsil).
