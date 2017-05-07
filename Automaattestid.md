@@ -17,7 +17,7 @@ Tulemus:
   
 ![FireFox Selenium IDE automaattest](http://i.imgur.com/ebCxmHo.png)
   
-Kõik skripti käivitamiseks vajaminev asub selles zip-failis: [FireFox Selenium IDE automaattest](#)  
+Kõik skripti käivitamiseks vajaminev asub selles zip-failis: [FireFox Selenium IDE automaattest](https://www.dropbox.com/s/uqzw4jme26c0yds/FireFox%20Selenium%20IDE%20automaattest.7z?dl=0)  
 Testide avamiseks ja käivitamiseks tuleb:  
 * Laadida alla ülaltoodud zip fail ning see lahti pakkida - tekib kaust nimega "FireFox Selenium IDE automaattest".
 * Laadida alla FireFox plugin Selenium IDE 2.9.1.1 ning see FireFoxis käivitada.
