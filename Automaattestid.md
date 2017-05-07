@@ -1,0 +1,27 @@
+## Automaattestid
+### Testitavad funktsionaalsused:  
+* meemide kerimine
+* meemide vaatamine
+* meemide kommenteerimine
+* meemide üles-alla hääletamine
+* meemide lisamine
+* meemide reportimine
+* kommentaaride üles-alla hääletamine
+* kommentaaride eemaldamine
+* sisse logimine
+* välja logimine
+* registreerimine  
+
+### Mõningad tehtud testid, kasutades FireFox Selenium IDE 2.9.1.1
+Tulemus:  
+  
+![FireFox Selenium IDE automaattest](http://i.imgur.com/ebCxmHo.png)
+  
+Kõik skripti käivitamiseks vajaminev asub selles zip-failis: [FireFox Selenium IDE automaattesti zip](#)  
+Testide avamiseks ja käivitamiseks tuleb:  
+* Laadida alla ülaltoodud zip fail ning see lahti pakkida - tekib kaust nimega "FireFox Selenium IDE automaattest".
+* Laadida alla FireFox plugin Selenium IDE 2.9.1.1 ning see FireFoxis käivitada.
+* Seejärel tuleks allalaetud pluginas avada lahtipakitud kaustas olev fail nimega "test" : File -> Open Test Suite -> test (lahtipakitud kaustas asuv skript).
+* Nüüd tuleks avanenud testid käivitada, sättides kiiruseks umbes pool (fast ja slow vahepeal, muidu võib juhtuda, et liigse kiiruse peal ei jõua teatud asjad ära laadida või mõned muud anomaaliad).  
+  
+Kui kõik läks hästi, siis peaksid kõik testid läbi minema.
