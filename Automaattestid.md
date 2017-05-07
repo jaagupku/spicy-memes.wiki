@@ -31,6 +31,6 @@ Kui kõik läks hästi, siis peaksid kõik testid läbi minema.
 ### Testid, mis kasutavad Javat ja WebDriverit
 Tulemus:
 
-[![Selenium WebDriver tulemused](http://i.imgur.com/qWpN8Lu.png)](http://i.imgur.com/qWpN8Lu.png)
+[![Selenium WebDriver tulemused](http://i.imgur.com/mu4Syoe.png)](http://i.imgur.com/mu4Syoe.png)
 
 Skripti käivitamiseks on vaja Java JRE-d või JDK-d. Navigeerige kausta `/test` ja käivitage käsk `gradlew clean test` (Töötab ainult Windowsil).
