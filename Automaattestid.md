@@ -10,7 +10,9 @@
 * kommentaaride eemaldamine
 * sisse logimine
 * välja logimine
-* registreerimine  
+* registreerimine
+* keele vahetamine
+* otsing
 
 ### Mõningad tehtud testid, kasutades FireFox Selenium IDE 2.9.1.1
 Tulemus:  
@@ -25,3 +27,8 @@ Testide avamiseks ja käivitamiseks tuleb:
 * Nüüd tuleks avanenud testid käivitada, sättides kiiruseks umbes pool (fast ja slow vahepeal, muidu võib juhtuda, et liigse kiiruse peal ei jõua teatud asjad ära laadida või mõned muud anomaaliad).  
   
 Kui kõik läks hästi, siis peaksid kõik testid läbi minema.
+
+### Testid, mis kasutavad Java-t ja WebDriverit
+Tulemus:
+
+...
