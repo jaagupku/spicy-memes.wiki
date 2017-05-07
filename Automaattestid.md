@@ -28,7 +28,9 @@ Testide avamiseks ja käivitamiseks tuleb:
   
 Kui kõik läks hästi, siis peaksid kõik testid läbi minema.
 
-### Testid, mis kasutavad Java-t ja WebDriverit
+### Testid, mis kasutavad Javat ja WebDriverit
 Tulemus:
 
-...
+![Selenium WebDriver tulemused](http://i.imgur.com/qWpN8Lu.png)
+
+Skripti käivitamiseks on vaja Java JRE-d või JDK-d. Navigeerige kausta `/test` ja käivitage käsk `gradlew clean test`.
