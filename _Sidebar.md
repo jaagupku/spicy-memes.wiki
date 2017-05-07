@@ -12,3 +12,6 @@
 - **[Etapp 4](https://github.com/jaagupku/spicy-memes/wiki#4-etapp)**
 - **[Etapp 5](https://github.com/jaagupku/spicy-memes/wiki#5-etapp)**
   * [[Päringute arvu ja mahu piiramine]]
+- **[Etapp 6](https://github.com/jaagupku/spicy-memes/wiki#6-etapp)**
+  * [[Automaattestid]]
+  * [[Jõudlustestid]]
