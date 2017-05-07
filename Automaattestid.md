@@ -17,7 +17,7 @@
 ### Mõningad tehtud testid, kasutades FireFox Selenium IDE 2.9.1.1
 Tulemus:  
   
-![FireFox Selenium IDE automaattest](http://i.imgur.com/ebCxmHo.png)
+[![FireFox Selenium IDE automaattest](http://i.imgur.com/ebCxmHo.png)](http://i.imgur.com/ebCxmHo.png)
   
 Kõik skripti käivitamiseks vajaminev asub selles zip-failis: [FireFox Selenium IDE automaattest](https://www.dropbox.com/s/uqzw4jme26c0yds/FireFox%20Selenium%20IDE%20automaattest.7z?dl=0)  
 Testide avamiseks ja käivitamiseks tuleb:  
@@ -31,6 +31,6 @@ Kui kõik läks hästi, siis peaksid kõik testid läbi minema.
 ### Testid, mis kasutavad Javat ja WebDriverit
 Tulemus:
 
-![Selenium WebDriver tulemused](http://i.imgur.com/qWpN8Lu.png)
+[![Selenium WebDriver tulemused](http://i.imgur.com/qWpN8Lu.png)](http://i.imgur.com/qWpN8Lu.png)
 
 Skripti käivitamiseks on vaja Java JRE-d või JDK-d. Navigeerige kausta `/test` ja käivitage käsk `gradlew clean test`.
