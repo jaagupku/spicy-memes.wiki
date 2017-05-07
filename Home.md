@@ -42,5 +42,7 @@ Lisaks on footerisse lisatud site-map
 Funktsionaalsustest: Reportimine, admin kasutajal võimalus reporte hallata, kommentaare kustutada, kasutajaid kustutada, meemide otsimine.
 
 # 6. Etapp
+* 3.3 [[Automaattestid]]
+* 3.4 [[Jõudlustestid]]
 
 # 7. Etapp
