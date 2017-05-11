@@ -15,3 +15,4 @@
 - **[Etapp 6](https://github.com/jaagupku/spicy-memes/wiki#6-etapp)**
   * [[Automaattestid]]
   * [[Jõudlustestid]]
+- **[Etapp 7](https://github.com/jaagupku/spicy-memes/wiki#7-etapp)**
