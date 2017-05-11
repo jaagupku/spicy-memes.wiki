@@ -45,6 +45,6 @@ Funktsionaalsustest: Reportimine, admin kasutajal võimalus reporte hallata, kom
 * 3.3 [[Automaattestid]]
 * 3.4 [[Jõudlustestid]]
 
-[Registreerimis/meemilisamise/logimise valideerimis errorid](http://i.imgur.com/FnOBuSw.png) [kood](https://github.com/jaagupku/spicy-memes/commit/914207cc020c32aeae40233e2226c81c9b3b56d7)
+[Registreerimis/meemilisamise/logimise](http://i.imgur.com/FnOBuSw.png) valideerimis errorid parandatud. [kood](https://github.com/jaagupku/spicy-memes/commit/914207cc020c32aeae40233e2226c81c9b3b56d7)
 
 # 7. Etapp
