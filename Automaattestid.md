@@ -34,4 +34,4 @@ Tulemus:
 
 [![Selenium WebDriver tulemused](http://i.imgur.com/mu4Syoe.png)](http://i.imgur.com/mu4Syoe.png)
 
-Skripti käivitamiseks on vaja Java JRE-d või JDK-d. Navigeerige kausta `/test` ja käivitage käsk `gradlew clean test` (Töötab ainult Windowsil).
+Skripti käivitamiseks on vaja Java JRE-d või JDK-d. Navigeerige kausta `/test` ja käivitage käsk `gradlew clean test` (Töötab ainult Windowsil). [Test kaust repos](https://github.com/jaagupku/spicy-memes/tree/etapp-6/test/src/test/java)
