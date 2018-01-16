@@ -1,5 +1,5 @@
 - **[[Home]]**
-- **[Testkeskkond](http://spicymemes.cs.ut.ee/)**
+- **[Testkeskkond](http://mytestdomain.hol.es/)**
 - **[Etapp 1](https://github.com/jaagupku/spicy-memes/wiki#1-etapp)**
   * [[Projektiplaan]]
   * [[Prototüüp]]
